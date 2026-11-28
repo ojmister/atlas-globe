@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T17:27:49.562464+00:00",
-  "generated_at_unix": 1795886869,
+  "generated_at": "2026-11-28T23:32:49.257873+00:00",
+  "generated_at_unix": 1795908769,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2232,7 +2232,7 @@
       "price": 0.7019,
       "changePct": -0.019,
       "changePct1w": 0.6703,
-      "changePct1m": -1.8325,
+      "changePct1m": -1.836,
       "changePct1y": -1.5581
     },
     "CADGBP": {
@@ -2274,7 +2274,7 @@
       "price": 0.1463,
       "changePct": -0.3146,
       "changePct1w": -0.2956,
-      "changePct1m": -1.977,
+      "changePct1m": -2.2136,
       "changePct1y": -5.7942
     },
     "DKKGBP": {
@@ -2309,7 +2309,7 @@
       "price": 0.1277,
       "changePct": 0.0863,
       "changePct1w": 0.1648,
-      "changePct1m": 0.1925,
+      "changePct1m": 0.2043,
       "changePct1y": -0.6514
     },
     "HKDGBP": {
@@ -2463,7 +2463,7 @@
       "price": 0.0974,
       "changePct": -0.5287,
       "changePct1w": -0.644,
-      "changePct1m": -3.5042,
+      "changePct1m": -4.0699,
       "changePct1y": -7.7104
     },
     "SEKGBP": {
@@ -2477,7 +2477,7 @@
       "price": 0.775,
       "changePct": -0.0046,
       "changePct1w": 0.0969,
-      "changePct1m": -0.7215,
+      "changePct1m": -0.8246,
       "changePct1y": 0.4976
     },
     "SGDGBP": {
@@ -2540,7 +2540,7 @@
       "price": 0.0576,
       "changePct": 0.876,
       "changePct1w": 0.7203,
-      "changePct1m": -4.3798,
+      "changePct1m": -4.3922,
       "changePct1y": -1.3163
     },
     "ZARGBP": {
