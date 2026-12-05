@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T02:50:21.910572+00:00",
-  "generated_at_unix": 1796439021,
+  "generated_at": "2026-12-05T11:43:18.736896+00:00",
+  "generated_at_unix": 1796470998,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -130,8 +130,8 @@
         "changePct1y": 2.9,
         "currency": "USD",
         "exchange": "NIM",
-        "dayHigh": 24531.2168,
-        "dayLow": 24063.1328,
+        "dayHigh": 24531.2207,
+        "dayLow": 24063.1309,
         "yearHigh": 27722.75,
         "yearLow": 20690.25,
         "spark30": [
@@ -726,17 +726,17 @@
       "countryMarketCapUsdTn": 4.0,
       "currencyCode": "CAD",
       "quote": {
-        "price": 35458.8281,
+        "price": 35458.8008,
         "previousClose": 35471.6016,
-        "change": -12.7734,
-        "changePct": -0.036,
-        "changePct1w": 1.7765,
+        "change": -12.8008,
+        "changePct": -0.0361,
+        "changePct1w": 1.7764,
         "changePct1m": -2.4286,
-        "changePct1y": 12.6478,
+        "changePct1y": 12.6477,
         "currency": "CAD",
         "exchange": "TSI",
         "dayHigh": 35614.8008,
-        "dayLow": 35409.9883,
+        "dayLow": 35410.0,
         "yearHigh": 37069.1016,
         "yearLow": 31146.3008,
         "spark30": [
@@ -769,7 +769,7 @@
           34991.8008,
           35408.1016,
           35471.6016,
-          35458.8281
+          35458.8008
         ]
       }
     },
@@ -1056,17 +1056,17 @@
       "countryMarketCapUsdTn": 1.01,
       "currencyCode": "BRL",
       "quote": {
-        "price": 170284.4844,
+        "price": 170285.0,
         "previousClose": 170703.0,
-        "change": -418.5156,
-        "changePct": -0.2452,
-        "changePct1w": -3.5614,
-        "changePct1m": 1.6235,
-        "changePct1y": 3.5441,
+        "change": -418.0,
+        "changePct": -0.2449,
+        "changePct1w": -3.5611,
+        "changePct1m": 1.6239,
+        "changePct1y": 3.5444,
         "currency": "BRL",
         "exchange": "SAO",
-        "dayHigh": 171915.7031,
-        "dayLow": 170157.7969,
+        "dayHigh": 171916.0,
+        "dayLow": 170158.0,
         "yearHigh": 209714.0,
         "yearLow": 155188.0,
         "spark30": [
@@ -1099,7 +1099,7 @@
           174631.0,
           172625.0,
           170703.0,
-          170284.4844
+          170285.0
         ]
       }
     },
@@ -1551,18 +1551,18 @@
       "countryMarketCapUsdTn": 0.6,
       "currencyCode": "DKK",
       "quote": {
-        "price": 2045.6866,
+        "price": 2045.6899,
         "previousClose": 2040.4399,
-        "change": 5.2467,
-        "changePct": 0.2571,
-        "changePct1w": 3.5932,
-        "changePct1m": 0.9408,
-        "changePct1y": 15.9811,
+        "change": 5.25,
+        "changePct": 0.2573,
+        "changePct1w": 3.5934,
+        "changePct1m": 0.941,
+        "changePct1y": 15.9813,
         "currency": "DKK",
         "exchange": "NIM",
-        "dayHigh": 2056.0542,
-        "dayLow": 2036.3207,
-        "yearHigh": 2056.0542,
+        "dayHigh": 2056.05,
+        "dayLow": 2036.3199,
+        "yearHigh": 2056.05,
         "yearLow": 1583.16,
         "spark30": [
           1881.45,
@@ -1594,7 +1594,7 @@
           2010.53,
           2035.48,
           2040.4399,
-          2045.6866
+          2045.6899
         ]
       }
     },
@@ -2257,11 +2257,11 @@
       "changePct1y": -3.4552
     },
     "CNYUSD": {
-      "price": 0.1503,
-      "changePct": 0.0781,
-      "changePct1w": 0.1382,
-      "changePct1m": 0.275,
-      "changePct1y": 6.2601
+      "price": 0.1499,
+      "changePct": -0.1394,
+      "changePct1w": -0.0795,
+      "changePct1m": 0.057,
+      "changePct1y": 6.0291
     },
     "CNYGBP": {
       "price": 0.1158,
@@ -2321,10 +2321,10 @@
     },
     "IDRUSD": {
       "price": 0.0001,
-      "changePct": 2.0849,
-      "changePct1w": -1.733,
-      "changePct1m": -2.687,
-      "changePct1y": -7.915
+      "changePct": -2.0636,
+      "changePct1w": -3.7609,
+      "changePct1m": -4.8413,
+      "changePct1y": -9.487
     },
     "IDRGBP": {
       "price": 0.0,
@@ -2349,10 +2349,10 @@
     },
     "INRUSD": {
       "price": 0.0108,
-      "changePct": 0.7977,
-      "changePct1w": 0.2167,
-      "changePct1m": 2.7083,
-      "changePct1y": -2.2542
+      "changePct": -0.7851,
+      "changePct1w": -0.5701,
+      "changePct1m": 1.6513,
+      "changePct1y": -3.3809
     },
     "INRGBP": {
       "price": 0.0079,
@@ -2377,10 +2377,10 @@
     },
     "KRWUSD": {
       "price": 0.0008,
-      "changePct": 0.6981,
-      "changePct1w": 2.0617,
-      "changePct1m": 2.0138,
-      "changePct1y": 11.2915
+      "changePct": -0.477,
+      "changePct1w": 1.5748,
+      "changePct1m": 1.3132,
+      "changePct1y": 11.3163
     },
     "KRWGBP": {
       "price": 0.0006,
@@ -2404,11 +2404,11 @@
       "changePct1y": -4.4491
     },
     "MYRUSD": {
-      "price": 0.24,
-      "changePct": -0.1008,
-      "changePct1w": -1.3006,
-      "changePct1m": -2.2221,
-      "changePct1y": -1.1327
+      "price": 0.2388,
+      "changePct": -0.4967,
+      "changePct1w": -1.7908,
+      "changePct1m": -3.0349,
+      "changePct1y": -1.755
     },
     "MYRGBP": {
       "price": 0.1849,
@@ -2433,10 +2433,10 @@
     },
     "PHPUSD": {
       "price": 0.0156,
-      "changePct": -0.309,
-      "changePct1w": -0.7397,
-      "changePct1m": -1.1236,
-      "changePct1y": -8.1489
+      "changePct": 0.05,
+      "changePct1w": -0.6901,
+      "changePct1m": -1.1538,
+      "changePct1y": -7.7814
     },
     "PHPGBP": {
       "price": 0.012,
