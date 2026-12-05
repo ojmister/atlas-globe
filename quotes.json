@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T11:43:18.736896+00:00",
-  "generated_at_unix": 1796470998,
+  "generated_at": "2026-12-05T20:16:44.085597+00:00",
+  "generated_at_unix": 1796501804,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2257,11 +2257,11 @@
       "changePct1y": -3.4552
     },
     "CNYUSD": {
-      "price": 0.1499,
-      "changePct": -0.1394,
-      "changePct1w": -0.0795,
-      "changePct1m": 0.057,
-      "changePct1y": 6.0291
+      "price": 0.1503,
+      "changePct": 0.0781,
+      "changePct1w": 0.1382,
+      "changePct1m": 0.275,
+      "changePct1y": 6.2601
     },
     "CNYGBP": {
       "price": 0.1158,
