@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T02:12:53.501656+00:00",
-  "generated_at_unix": 1796523173,
+  "generated_at": "2026-12-06T11:40:42.646735+00:00",
+  "generated_at_unix": 1796557242,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2257,11 +2257,11 @@
       "changePct1y": -3.4552
     },
     "CNYUSD": {
-      "price": 0.1503,
-      "changePct": 0.0781,
-      "changePct1w": 0.1382,
-      "changePct1m": 0.275,
-      "changePct1y": 6.2601
+      "price": 0.1499,
+      "changePct": -0.1394,
+      "changePct1w": -0.0795,
+      "changePct1m": 0.2804,
+      "changePct1y": 6.0291
     },
     "CNYGBP": {
       "price": 0.1158,
@@ -2302,7 +2302,7 @@
       "price": 1.2988,
       "changePct": 0.1688,
       "changePct1w": -0.913,
-      "changePct1m": -3.6314,
+      "changePct1m": -3.4807,
       "changePct1y": -2.5079
     },
     "HKDUSD": {
@@ -2323,7 +2323,7 @@
       "price": 0.0001,
       "changePct": -2.0636,
       "changePct1w": -3.7609,
-      "changePct1m": -4.8413,
+      "changePct1m": -5.0043,
       "changePct1y": -9.487
     },
     "IDRGBP": {
@@ -2351,7 +2351,7 @@
       "price": 0.0108,
       "changePct": -0.7851,
       "changePct1w": -0.5701,
-      "changePct1m": 1.6513,
+      "changePct1m": 1.5906,
       "changePct1y": -3.3809
     },
     "INRGBP": {
@@ -2379,7 +2379,7 @@
       "price": 0.0008,
       "changePct": -0.477,
       "changePct1w": 1.5748,
-      "changePct1m": 1.3132,
+      "changePct1m": 2.5433,
       "changePct1y": 11.3163
     },
     "KRWGBP": {
@@ -2407,7 +2407,7 @@
       "price": 0.2388,
       "changePct": -0.4967,
       "changePct1w": -1.7908,
-      "changePct1m": -3.0349,
+      "changePct1m": -3.4241,
       "changePct1y": -1.755
     },
     "MYRGBP": {
@@ -2435,7 +2435,7 @@
       "price": 0.0156,
       "changePct": 0.05,
       "changePct1w": -0.6901,
-      "changePct1m": -1.1538,
+      "changePct1m": -2.0359,
       "changePct1y": -7.7814
     },
     "PHPGBP": {
@@ -2533,7 +2533,7 @@
       "price": 0.77,
       "changePct": -0.1686,
       "changePct1w": 0.9214,
-      "changePct1m": 3.7682,
+      "changePct1m": 3.6062,
       "changePct1y": 2.5724
     },
     "ZARUSD": {
