@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:50:59.124802+00:00",
-  "generated_at_unix": 1797655859,
+  "generated_at": "2026-12-19T11:48:50.930283+00:00",
+  "generated_at_unix": 1797680930,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -66,13 +66,13 @@
       "countryMarketCapUsdTn": 86.9,
       "currencyCode": "USD",
       "quote": {
-        "price": 49574.6016,
+        "price": 49574.6289,
         "previousClose": 48973.7891,
-        "change": 600.8125,
-        "changePct": 1.2268,
-        "changePct1w": 1.1853,
+        "change": 600.8398,
+        "changePct": 1.2269,
+        "changePct1w": 1.1854,
         "changePct1m": -1.2422,
-        "changePct1y": 3.3841,
+        "changePct1y": 3.3842,
         "currency": "USD",
         "exchange": "DJI",
         "dayHigh": 49850.1094,
@@ -109,7 +109,7 @@
           47713.5117,
           47916.4219,
           48973.7891,
-          49574.6016
+          49574.6289
         ]
       }
     },
@@ -130,8 +130,8 @@
         "changePct1y": 8.1796,
         "currency": "USD",
         "exchange": "NIM",
-        "dayHigh": 24897.0273,
-        "dayLow": 24312.7441,
+        "dayHigh": 24897.0293,
+        "dayLow": 24312.7402,
         "yearHigh": 27722.75,
         "yearLow": 20690.25,
         "spark30": [
@@ -726,17 +726,17 @@
       "countryMarketCapUsdTn": 4.0,
       "currencyCode": "CAD",
       "quote": {
-        "price": 34779.3086,
+        "price": 34779.3008,
         "previousClose": 34530.1016,
-        "change": 249.207,
+        "change": 249.1992,
         "changePct": 0.7217,
         "changePct1w": 0.1939,
         "changePct1m": 0.5819,
         "changePct1y": 10.618,
         "currency": "CAD",
         "exchange": "TSI",
-        "dayHigh": 34945.4219,
-        "dayLow": 34446.75,
+        "dayHigh": 34945.3984,
+        "dayLow": 34446.8008,
         "yearHigh": 37069.1016,
         "yearLow": 31146.3008,
         "spark30": [
@@ -769,7 +769,7 @@
           34220.8984,
           34241.1016,
           34530.1016,
-          34779.3086
+          34779.3008
         ]
       }
     },
@@ -1551,17 +1551,17 @@
       "countryMarketCapUsdTn": 0.6,
       "currencyCode": "DKK",
       "quote": {
-        "price": 1965.7264,
+        "price": 1965.73,
         "previousClose": 1962.54,
-        "change": 3.1864,
-        "changePct": 0.1624,
-        "changePct1w": -0.9715,
-        "changePct1m": -0.3298,
-        "changePct1y": 10.0723,
+        "change": 3.1899,
+        "changePct": 0.1625,
+        "changePct1w": -0.9713,
+        "changePct1m": -0.3296,
+        "changePct1y": 10.0725,
         "currency": "DKK",
         "exchange": "NIM",
-        "dayHigh": 1980.5588,
-        "dayLow": 1964.855,
+        "dayHigh": 1980.5601,
+        "dayLow": 1964.85,
         "yearHigh": 2056.05,
         "yearLow": 1583.16,
         "spark30": [
@@ -1594,7 +1594,7 @@
           1949.04,
           1951.66,
           1962.54,
-          1965.7264
+          1965.73
         ]
       }
     },
@@ -2229,11 +2229,11 @@
       "changePct1y": null
     },
     "CADUSD": {
-      "price": 0.6934,
-      "changePct": 0.1123,
-      "changePct1w": -0.1047,
-      "changePct1m": -0.6324,
-      "changePct1y": -4.4723
+      "price": 0.6933,
+      "changePct": 0.1054,
+      "changePct1w": -0.1116,
+      "changePct1m": -0.6393,
+      "changePct1y": -4.479
     },
     "CADGBP": {
       "price": 0.5424,
@@ -2285,32 +2285,32 @@
       "changePct1y": -5.1486
     },
     "EURUSD": {
-      "price": 1.0731,
-      "changePct": 0.5526,
-      "changePct1w": -0.2908,
-      "changePct1m": -2.3854,
-      "changePct1y": -8.6156
+      "price": 1.0669,
+      "changePct": -0.5751,
+      "changePct1w": -0.8642,
+      "changePct1m": -2.7622,
+      "changePct1y": -9.0121
     },
     "EURGBP": {
-      "price": 0.8388,
-      "changePct": 0.3049,
-      "changePct1w": 0.6129,
-      "changePct1m": 0.7664,
-      "changePct1y": -4.4504
+      "price": 0.8352,
+      "changePct": -0.4387,
+      "changePct1w": 0.1715,
+      "changePct1m": 0.0731,
+      "changePct1y": -4.6589
     },
     "GBPUSD": {
-      "price": 1.2792,
-      "changePct": 0.2495,
-      "changePct1w": -0.8942,
-      "changePct1m": -3.1252,
-      "changePct1y": -4.3537
+      "price": 1.2772,
+      "changePct": -0.1584,
+      "changePct1w": -1.0511,
+      "changePct1m": -2.8494,
+      "changePct1y": -4.5822
     },
     "HKDUSD": {
       "price": 0.1276,
-      "changePct": -0.0089,
-      "changePct1w": -0.0242,
-      "changePct1m": 0.1302,
-      "changePct1y": -0.6879
+      "changePct": -0.0128,
+      "changePct1w": -0.0281,
+      "changePct1m": 0.1263,
+      "changePct1y": -0.6917
     },
     "HKDGBP": {
       "price": 0.0999,
@@ -2530,18 +2530,18 @@
       "changePct1y": -0.228
     },
     "USDGBP": {
-      "price": 0.7817,
-      "changePct": -0.2488,
-      "changePct1w": 0.9022,
-      "changePct1m": 3.226,
-      "changePct1y": 4.5519
+      "price": 0.783,
+      "changePct": 0.1586,
+      "changePct1w": 1.0623,
+      "changePct1m": 2.933,
+      "changePct1y": 4.8023
     },
     "ZARUSD": {
-      "price": 0.0563,
-      "changePct": -0.5216,
-      "changePct1w": -0.6264,
-      "changePct1m": -2.7319,
-      "changePct1y": -5.8451
+      "price": 0.0564,
+      "changePct": -0.3476,
+      "changePct1w": -0.4526,
+      "changePct1m": -2.5618,
+      "changePct1y": -5.6804
     },
     "ZARGBP": {
       "price": 0.0441,
