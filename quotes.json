@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T17:35:50.921033+00:00",
-  "generated_at_unix": 1798306550,
+  "generated_at": "2026-12-26T21:38:02.325245+00:00",
+  "generated_at_unix": 1798321082,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2299,11 +2299,11 @@
       "changePct1y": -4.096
     },
     "GBPUSD": {
-      "price": 1.275,
-      "changePct": -0.371,
-      "changePct1w": -0.0803,
-      "changePct1m": -2.1828,
-      "changePct1y": -5.649
+      "price": 1.2796,
+      "changePct": 0.3621,
+      "changePct1w": 0.032,
+      "changePct1m": -2.4147,
+      "changePct1y": -5.2747
     },
     "HKDUSD": {
       "price": 0.1276,
@@ -2530,11 +2530,11 @@
       "changePct1y": 0.9753
     },
     "USDGBP": {
-      "price": 0.7843,
-      "changePct": 0.3724,
-      "changePct1w": 0.0804,
-      "changePct1m": 2.2315,
-      "changePct1y": 5.9872
+      "price": 0.7815,
+      "changePct": -0.3608,
+      "changePct1w": -0.032,
+      "changePct1m": 2.4744,
+      "changePct1y": 5.5684
     },
     "ZARUSD": {
       "price": 0.0564,
