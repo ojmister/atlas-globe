@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T09:40:30.660410+00:00",
-  "generated_at_unix": 1798278030,
+  "generated_at": "2026-12-26T17:35:50.921033+00:00",
+  "generated_at_unix": 1798306550,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2215,11 +2215,11 @@
       "changePct1y": 2.5951
     },
     "BRLUSD": {
-      "price": 0.177,
-      "changePct": -0.062,
-      "changePct1w": 0.2673,
-      "changePct1m": 3.0662,
-      "changePct1y": -2.2873
+      "price": 0.1772,
+      "changePct": 0.0283,
+      "changePct1w": 0.3579,
+      "changePct1m": 3.1593,
+      "changePct1y": -2.199
     },
     "BRLGBP": {
       "price": 0.138,
@@ -2257,11 +2257,11 @@
       "changePct1y": -3.5506
     },
     "CNYUSD": {
-      "price": 0.1497,
-      "changePct": 0.3727,
-      "changePct1w": 0.3727,
-      "changePct1m": -0.244,
-      "changePct1y": 5.2049
+      "price": 0.1499,
+      "changePct": 0.5081,
+      "changePct1w": 0.5081,
+      "changePct1m": -0.1094,
+      "changePct1y": 5.3468
     },
     "CNYGBP": {
       "price": 0.1169,
@@ -2391,10 +2391,10 @@
     },
     "MXNUSD": {
       "price": 0.0504,
-      "changePct": 0.3452,
-      "changePct1w": 0.4021,
-      "changePct1m": -1.2472,
-      "changePct1y": -9.6348
+      "changePct": 0.3149,
+      "changePct1w": 0.3718,
+      "changePct1m": -1.277,
+      "changePct1y": -9.6621
     },
     "MXNGBP": {
       "price": 0.0394,
