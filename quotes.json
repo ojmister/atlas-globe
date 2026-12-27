@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T21:38:02.325245+00:00",
-  "generated_at_unix": 1798321082,
+  "generated_at": "2026-12-27T05:23:43.731796+00:00",
+  "generated_at_unix": 1798349023,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2204,14 +2204,14 @@
       "price": 0.6526,
       "changePct": 0.3472,
       "changePct1w": 1.2366,
-      "changePct1m": -1.5418,
+      "changePct1m": -1.6614,
       "changePct1y": -2.6827
     },
     "AUDGBP": {
       "price": 0.5092,
       "changePct": -0.153,
       "changePct1w": 1.0578,
-      "changePct1m": 0.7359,
+      "changePct1m": 0.5827,
       "changePct1y": 2.5951
     },
     "BRLUSD": {
@@ -2232,14 +2232,14 @@
       "price": 0.6973,
       "changePct": 0.1792,
       "changePct1w": 0.6778,
-      "changePct1m": -0.8744,
+      "changePct1m": -0.6673,
       "changePct1y": -4.6649
     },
     "CADGBP": {
       "price": 0.5443,
       "changePct": -0.2894,
       "changePct1w": 0.5338,
-      "changePct1m": 1.4463,
+      "changePct1m": 1.6395,
       "changePct1y": 0.5505
     },
     "CHFUSD": {
@@ -2257,11 +2257,11 @@
       "changePct1y": -3.5506
     },
     "CNYUSD": {
-      "price": 0.1499,
-      "changePct": 0.5081,
-      "changePct1w": 0.5081,
-      "changePct1m": -0.1094,
-      "changePct1y": 5.3468
+      "price": 0.1497,
+      "changePct": 0.3652,
+      "changePct1w": 0.3652,
+      "changePct1m": -0.2515,
+      "changePct1y": 5.197
     },
     "CNYGBP": {
       "price": 0.1169,
@@ -2274,14 +2274,14 @@
       "price": 0.1432,
       "changePct": 0.289,
       "changePct1w": -0.2593,
-      "changePct1m": -2.4574,
+      "changePct1m": -2.4514,
       "changePct1y": -9.2464
     },
     "DKKGBP": {
       "price": 0.1114,
       "changePct": -0.4922,
       "changePct1w": -0.7183,
-      "changePct1m": -0.4788,
+      "changePct1m": -0.5073,
       "changePct1y": -4.5824
     },
     "EURUSD": {
@@ -2302,29 +2302,29 @@
       "price": 1.2796,
       "changePct": 0.3621,
       "changePct1w": 0.032,
-      "changePct1m": -2.4147,
+      "changePct1m": -2.3725,
       "changePct1y": -5.2747
     },
     "HKDUSD": {
       "price": 0.1276,
       "changePct": -0.0204,
       "changePct1w": -0.0447,
-      "changePct1m": 0.0102,
+      "changePct1m": -0.0158,
       "changePct1y": -0.7859
     },
     "HKDGBP": {
       "price": 0.0996,
       "changePct": -0.4526,
       "changePct1w": -0.1533,
-      "changePct1m": 2.3999,
+      "changePct1m": 2.3389,
       "changePct1y": 4.6589
     },
     "IDRUSD": {
       "price": 0.0001,
-      "changePct": 0.556,
-      "changePct1w": 0.4409,
-      "changePct1m": -0.5679,
-      "changePct1y": -8.6875
+      "changePct": 0.1303,
+      "changePct1w": 0.0157,
+      "changePct1m": -3.8914,
+      "changePct1y": -9.0741
     },
     "IDRGBP": {
       "price": 0.0,
@@ -2351,7 +2351,7 @@
       "price": 0.0108,
       "changePct": -0.0872,
       "changePct1w": -0.6832,
-      "changePct1m": -0.7451,
+      "changePct1m": -0.5166,
       "changePct1y": -3.039
     },
     "INRGBP": {
@@ -2404,11 +2404,11 @@
       "changePct1y": -4.7052
     },
     "MYRUSD": {
-      "price": 0.2407,
-      "changePct": 0.2912,
-      "changePct1w": 0.6017,
-      "changePct1m": -0.9049,
-      "changePct1y": -2.7076
+      "price": 0.2405,
+      "changePct": 0.202,
+      "changePct1w": 0.5122,
+      "changePct1m": -1.0989,
+      "changePct1y": -2.7941
     },
     "MYRGBP": {
       "price": 0.188,
@@ -2421,14 +2421,14 @@
       "price": 0.5399,
       "changePct": 0.4049,
       "changePct1w": 0.9648,
-      "changePct1m": -1.5776,
+      "changePct1m": -1.3114,
       "changePct1y": -7.4949
     },
     "NZDGBP": {
       "price": 0.4212,
       "changePct": -0.0475,
       "changePct1w": 0.7897,
-      "changePct1m": 0.7029,
+      "changePct1m": 0.9467,
       "changePct1y": -2.4819
     },
     "PHPUSD": {
@@ -2463,28 +2463,28 @@
       "price": 0.0953,
       "changePct": 0.1296,
       "changePct1w": 0.4421,
-      "changePct1m": -2.5004,
+      "changePct1m": -2.751,
       "changePct1y": -12.6407
     },
     "SEKGBP": {
       "price": 0.0742,
       "changePct": -0.5899,
       "changePct1w": 0.031,
-      "changePct1m": -0.431,
+      "changePct1m": -0.727,
       "changePct1y": -8.0664
     },
     "SGDUSD": {
       "price": 0.77,
       "changePct": 0.1856,
       "changePct1w": 0.1617,
-      "changePct1m": -0.6699,
+      "changePct1m": -0.6514,
       "changePct1y": -1.1234
     },
     "SGDGBP": {
       "price": 0.6013,
       "changePct": -0.2356,
       "changePct1w": 0.1032,
-      "changePct1m": 1.717,
+      "changePct1m": 1.7357,
       "changePct1y": 4.3235
     },
     "THBUSD": {
@@ -2533,21 +2533,21 @@
       "price": 0.7815,
       "changePct": -0.3608,
       "changePct1w": -0.032,
-      "changePct1m": 2.4744,
+      "changePct1m": 2.4301,
       "changePct1y": 5.5684
     },
     "ZARUSD": {
       "price": 0.0564,
       "changePct": 0.2611,
       "changePct1w": -0.4032,
-      "changePct1m": -1.0646,
+      "changePct1m": -1.1957,
       "changePct1y": -6.2395
     },
     "ZARGBP": {
       "price": 0.044,
       "changePct": -0.1453,
       "changePct1w": -0.5134,
-      "changePct1m": 1.2848,
+      "changePct1m": 1.1683,
       "changePct1y": -0.9636
     }
   },
