@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T05:47:58.628863+00:00",
-  "generated_at_unix": 1798868878,
+  "generated_at": "2027-01-02T13:26:21.909944+00:00",
+  "generated_at_unix": 1798896381,
   "source": "Yahoo Finance via yfinance",
   "markets": [
     {
@@ -2215,11 +2215,11 @@
       "changePct1y": 2.9661
     },
     "BRLUSD": {
-      "price": 0.1749,
-      "changePct": -0.7609,
-      "changePct1w": -1.249,
-      "changePct1m": -2.6099,
-      "changePct1y": -4.2053
+      "price": 0.1753,
+      "changePct": 0.1963,
+      "changePct1w": -1.0551,
+      "changePct1m": -2.0542,
+      "changePct1y": -3.3021
     },
     "BRLGBP": {
       "price": 0.138,
